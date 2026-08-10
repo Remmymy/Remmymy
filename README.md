@@ -1,24 +1,27 @@
 <div align="center">
 
   <!-- Top Lace Divider -->
-  <img src="https://github.com" width="100%" />
-
-  <br>
-
-  <!-- Middle Anime Picture -->
-  <img src="https://github.com" width="85%" />
-
-  <br>
-
-  <!-- Bottom Lace Divider -->
-  <img src="https://github.com" width="100%" />
+  <img src="https://vamp.casa" width="400" height="auto" />
 
   <br><br>
 
+  <!-- Central Gothic Mirror Artwork -->
+  <img src="https://vamp.casa" width="350" height="auto" />
 
   <br><br>
 
-  <!-- Your text bio below -->
+  <!-- Bottom Leaf Divider -->
+  <img src="https://vamp.casa" width="350" height="auto" />
+
+  <br><br><br>
+
+  <!-- Your Custom Bio Text -->
   <p>.. CALL ME ... REMMY</p>
+  
+  <p>15 yo ° ° SHE / HER ···</p>
+  
+  <p>` ` CHOOSE / YOUR / FAVORITE / CHARACTERS •</p>
+  
+  <p>° ° WELCOME TO MY PROFILE PLS DNC </p>
 
 </div>
