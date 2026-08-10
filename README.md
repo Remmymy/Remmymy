@@ -26,7 +26,7 @@
   <br>
   <p>◌ 💜 ◌ <i>thanks for stopping by ! dnc or inspo without asking please . . .</i></p
 
- <img width="2048" height="2048" alt="1000172338" src="https://github.com/user-attachments/assets/56e5f581-82e6-4d1c-a62b-da119c6fc30d" />
+ The Cutest ! <img width="2048" height="2048" alt="1000172338" src="https://github.com/user-attachments/assets/56e5f581-82e6-4d1c-a62b-da119c6fc30d" />
 
 
 
