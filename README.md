@@ -1,27 +1,34 @@
 <div align="center">
 
   <!-- Top Lace Divider -->
-  <img src="https://vamp.casa" width="400" height="auto" />
+<img width="2048" height="2048" alt="1000172335" src="https://github.com/user-attachments/assets/91812d85-7ec1-467d-9c33-61ab43237eea" />
 
-  <br><br>
 
-  <!-- Central Gothic Mirror Artwork -->
-  <img src="https://vamp.casa" width="350" height="auto" />
-
-  <br><br>
-
-  <!-- Bottom Leaf Divider -->
-  <img src="https://vamp.casa" width="350" height="auto" />
-
-  <br><br><br>
-
-  <!-- Your Custom Bio Text -->
-  <p>.. CALL ME ... REMMY</p>
+  <!-- ━━━━━━━━━━━━━ CUTESY INFO SECTION ━━━━━━━━━━━━━ -->
+  <br>
   
-  <p>15 yo ° ° SHE / HER ···</p>
+  <p>🔮 <b>· · ─── 𝕸𝗈𝗋౿ 𝒜ᑲⱺυ𝗍 𝕸౿ ─── · ·</b></p>
   
-  <p>` ` CHOOSE / YOUR / FAVORITE / CHARACTERS •</p>
+  <p>🪷 ° ° <i>" the only one who decides my worth is me . "</i> ° °</p>
   
-  <p>° ° WELCOME TO MY PROFILE PLS DNC </p>
+  <p>💜 <b>𝖫ꪱᜒƙ౿ડ:</b> my friends · gaming · drawing · sleeping · itoshi rin, michael kaiser, vivian hugo •</p>
+  
+  <p>🪷 <b>𝖣ꪱᜒડᥣꪱᜒƙ౿ડ:</b> basic dni · incest · mean people · pedo •</p>
+  
+  <p>🔮 <b>𝖢υ𝗋𝗋౿𐓣𝗍 ᝪᑲડ౿ડડꪱᜒ𝗈𐓣:</b> snakelike 'star collide' -song / Bllk! •</p>
 
-</div>
+  <br>
+  
+    👾 · · ─── FIND ME HERE ─── · · 👾
+  
+  <p>🍇 <b>𝖣ꪱᜒડɕ𝗈𝗋ᑯ:</b> @itoshirin1956 • 🎮 
+  
+  <br>
+  <p>◌ 💜 ◌ <i>thanks for stopping by ! dnc or inspo without asking please . . .</i></p>
+
+
+<img width="2048" height="2048" alt="1000172337" src="https://github.com/user-attachments/assets/8fb6290e-a4f3-4c47-b643-8da28f2c6177" />
+
+
+  
+
