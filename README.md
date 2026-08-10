@@ -26,8 +26,8 @@
   <br>
   <p>◌ 💜 ◌ <i>thanks for stopping by ! dnc or inspo without asking please . . .</i></p
 
- <img src=<img width="2048" height="2048" alt="1000172337" src="https://github.com/user-attachments/assets/ad3bb7a2-b338-4b92-a5fe-c63b45b01e5d" />
- width="100%" height="auto" />
+ <img width="2048" height="2048" alt="1000172338" src="https://github.com/user-attachments/assets/56e5f581-82e6-4d1c-a62b-da119c6fc30d" />
+
 
 
   
