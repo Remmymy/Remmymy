@@ -24,10 +24,10 @@
   <p>🍇 <b>𝖣ꪱᜒડɕ𝗈𝗋ᑯ:</b> @itoshirin1956 • 🎮 
   
   <br>
-  <p>◌ 💜 ◌ <i>thanks for stopping by ! dnc or inspo without asking please . . .</i></p>
+  <p>◌ 💜 ◌ <i>thanks for stopping by ! dnc or inspo without asking please . . .</i></p
 
-
-<img width="2048" height="2048" alt="1000172337" src="https://github.com/user-attachments/assets/8fb6290e-a4f3-4c47-b643-8da28f2c6177" />
+ <img src=<img width="2048" height="2048" alt="1000172337" src="https://github.com/user-attachments/assets/ad3bb7a2-b338-4b92-a5fe-c63b45b01e5d" />
+ width="100%" height="auto" />
 
 
   
