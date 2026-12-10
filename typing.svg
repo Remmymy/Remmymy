@@ -1,0 +1,29 @@
+<svg width="340" height="40" viewBox="0 0 340 40" xmlns="http://w3.org">
+  <style>
+    .line1 {
+      font-family: monospace;
+      font-size: 13px;
+      font-weight: bold;
+      fill: #CAA8A4;
+      animation: show1 8s infinite;
+    }
+    .line2 {
+      font-family: monospace;
+      font-size: 13px;
+      font-weight: bold;
+      fill: #98A095;
+      animation: show2 8s infinite;
+    }
+    @keyframes show1 {
+      0%, 45% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes show2 {
+      0%, 45% { opacity: 0; }
+      50%, 95% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+  </style>
+  <text x="50%" y="24" text-anchor="middle" class="line1">✦ devour me whole, Rin-rin~! ✦</text>
+  <text x="50%" y="24" text-anchor="middle" class="line2">✦ shut up, you annoying demon. ✦</text>
+</svg>
