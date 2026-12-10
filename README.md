@@ -20,7 +20,7 @@ ${\color{#5E6E64}\textsf{\footnotesize before}\ \color{#6E7D73}\textsf{\footnote
 
 <div align="center">
 
-<img src="IMG_20261210_194618.png" width="340" alt="lace divider" />
+<img src="Untitled24_20261210201315.png" width="100%" alt="lace divider" />
 
 <br><br>
 
