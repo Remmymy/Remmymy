@@ -1,8 +1,7 @@
-<div align="right">
-
-<img src="Untitled21_20261210133155.png" width="135" alt="ryurin" />
-
-</div>
+<p align="center">
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="Untitled21_20261210133155.png" width="135" alt="ryurin" />
+</p>
 
 <div align="left">
 
