@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://demolab.com✦+devour+me+whole,+Rin-rin~!+✦;✦+shut+up,+you+annoying+demon.+✦" alt="Typing SVG" />
+<img src="https://demolab.com" alt="Typing SVG" />
 
 </div>
 
