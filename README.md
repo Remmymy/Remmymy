@@ -22,4 +22,16 @@ ${\color{#5E6E64}\textsf{\footnotesize before}\ \color{#6E7D73}\textsf{\footnote
 
 <img src="IMG_20261210_194618.png" width="100%" alt="lace divider" />
 
+<br><br>
+
+<img src="ezgif-4480415e1e015e56.gif" width="40" alt="pixel heart" />
+<table>
+  <tr>
+    <td align="center"><a href="#">${\color{#CAA8A4}\textsf{\footnotesize BYI}}$</a></td>
+    <td align="center"><a href="#">${\color{#DFCDD1}\textsf{\footnotesize DNI}}$</a></td>
+    <td align="center"><a href="#">${\color{#98A095}\textsf{\footnotesize FAVS}}$</a></td>
+    <td align="center"><a href="#">${\color{#8B907A}\textsf{\footnotesize GALLERY}}$</a></td>
+  </tr>
+</table>
+
 </div>
