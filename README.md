@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://demolab.com" alt="Typing SVG" />
+<img src="typing.svg" alt="ryurin animated" />
 
 </div>
 
