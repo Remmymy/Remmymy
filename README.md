@@ -1,3 +1,4 @@
-$${\color{#FF1E56}\textsf{You}\ \color{#FF4D6D}\textsf{set}\ \color{#FF758F}\textsf{my}\ \color{#C77DFF}\textsf{blood}\ \color{#00B4D8}\textsf{on}\ \color{#0077B6}\textsf{fire,}}$$
+$${\color{#FF2E7E}\textsf{You}\ \color{#FF5C9D}\textsf{set}\ \color{#FF8FAB}\textsf{my}\ \color{#B5E48C}\textsf{blood}\ \color{#76C893}\textsf{on}\ \color{#38B000}\textsf{fire,}}$$
 
-$${\color{#0077B6}\textsf{while}\ \color{#00B4D8}\textsf{I}\ \color{#90E0EF}\textsf{drown}\ \color{#FF758F}\textsf{in}\ \color{#FF4D6D}\textsf{your}\ \color{#FF1E56}\textsf{chaos.}}$$
+$${\color{#38B000}\textsf{while}\ \color{#76C893}\textsf{I}\ \color{#B5E48C}\textsf{drown}\ \color{#FF8FAB}\textsf{in}\ \color{#FF5C9D}\textsf{your}\ \color{#FF2E7E}\textsf{chaos.}}$$
+
