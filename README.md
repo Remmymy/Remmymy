@@ -24,14 +24,6 @@ ${\color{#5E6E64}\textsf{\footnotesize before}\ \color{#6E7D73}\textsf{\footnote
 
 <br><br>
 
-<img src="ezgif-4480415e1e015e56.gif" width="40" alt="pixel heart" />
-<table>
-  <tr>
-    <td align="center"><a href="#">BYI</a></td>
-    <td align="center"><a href="#">DNI</a></td>
-    <td align="center"><a href="#">FAVS</a></td>
-    <td align="center"><a href="#">GALLERY</a></td>
-  </tr>
-</table>
+<img src="ezgif-4480415e1e015e56.gif" width="42" alt="pixel heart" />
 
 </div>
