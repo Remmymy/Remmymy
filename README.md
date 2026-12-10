@@ -24,6 +24,6 @@ ${\color{#5E6E64}\textsf{\footnotesize before}\ \color{#6E7D73}\textsf{\footnote
 
 <br><br>
 
-<img src="ezgif-4480415e1e015e56.gif" alt="pixel heart" />
+<img src="ezgif-634ed2c06a2a6061.gif" alt="pixel heart" />
 
 </div>
