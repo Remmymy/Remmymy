@@ -1,18 +1,10 @@
-<div align="center">
-
-<img src="typing.svg" alt="ryurin animated" />
-
-</div>
+<img align="right" src="Untitled21_20261210133155.png" width="140" alt="ryurin" />
 
 <br>
 
-<img align="right" src="Untitled21_20261210133155.png" width="135" alt="ryurin" />
+${\color{#CAA8A4}\textsf{\footnotesize You}\ \color{#D5B9B6}\textsf{\footnotesize set}\ \color{#DFCDD1}\textsf{\footnotesize my}\ \color{#E8D8DC}\textsf{\footnotesize soul}\ \color{#DFCDD1}\textsf{\footnotesize on}\ \color{#CAA8A4}\textsf{\footnotesize fire,}}$
 
-<br>
-
-${\color{#CAA8A4}\textsf{\footnotesize You}\ \color{#D5B9B6}\textsf{\footnotesize set}\ \color{#DFCDD1}\textsf{\footnotesize my}\ \color{#E8D8DC}\textsf{\footnotesize soul}}$
-
-${\quad \color{#B88E8A}\textsf{\footnotesize on}\ \color{#CAA8A4}\textsf{\footnotesize fire,}\ \color{#DFCDD1}\textsf{\footnotesize Rin-rin~!}}$
+${\quad \color{#B88E8A}\textsf{\footnotesize devour}\ \color{#CAA8A4}\textsf{\footnotesize me}\ \color{#DFCDD1}\textsf{\footnotesize whole,}\ \color{#CAA8A4}\textsf{\footnotesize Rin-rin~!}}$
 
 <br clear="both"/>
 
