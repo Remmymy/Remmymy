@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- SIDE-BY-SIDE: TEXT ON LEFT + RYURIN PICTURE ON RIGHT -->
 <table>
   <tr>
     <td align="left" valign="middle">
@@ -15,10 +14,10 @@ ${\quad \color{#98A095}\textsf{Shut}\ \color{#8B907A}\textsf{up,}\ \color{#7D887
 
 ${\color{#5E6E64}\textsf{before}\ \color{#6E7D73}\textsf{I}\ \color{#8B907A}\textsf{destroy}\ \color{#98A095}\textsf{your}\ \color{#8B907A}\textsf{chaos.}}$
 
-    </td>
-    <td align="center" valign="middle">
-      <img src="Untitled21_20261210133155.png" width="180" alt="ryurin" />
-    </td>
+</td>
+<td align="center" valign="middle">
+<img src="Untitled21_20261210133155.png" width="180" alt="ryurin" />
+</td>
   </tr>
 </table>
 
