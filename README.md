@@ -20,10 +20,10 @@ ${\color{#5E6E64}\textsf{\footnotesize before}\ \color{#6E7D73}\textsf{\footnote
 
 <div align="center">
 
-<img src="IMG_20261210_194618.png" width="100%" alt="lace divider" />
+<img src="IMG_20261210_194618.png" width="340" alt="lace divider" />
 
 <br><br>
 
-<img src="ezgif-4480415e1e015e56.gif" alt="pixel heart" />
+<img src="ezgif-4480415e1e015e56.gif" width="42" alt="pixel heart" />
 
 </div>
