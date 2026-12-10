@@ -1,18 +1,18 @@
-<img align="right" src="Untitled21_20261210133155.png" width="135" alt="ryurin" />
+<img align="right" src="Untitled21_20261210133155.png" width="140" alt="ryurin" />
 
-<br>
+${\color{#F5E8EB}\textsf{\footnotesize You}\ \color{#ECDCDE}\textsf{\footnotesize set}\ \color{#E3D0D4}\textsf{\footnotesize my}\ \color{#DFCDD1}\textsf{\footnotesize soul}}$
 
-${\color{#CAA8A4}\textsf{\footnotesize You}\ \color{#D5B9B6}\textsf{\footnotesize set}\ \color{#DFCDD1}\textsf{\footnotesize my}\ \color{#E8D8DC}\textsf{\footnotesize soul}}$
+${\quad \color{#D9C2C6}\textsf{\footnotesize on}\ \color{#D4B7BA}\textsf{\footnotesize fire,}\ \color{#CEACB0}\textsf{\footnotesize devour}}$
 
-${\quad \color{#B88E8A}\textsf{\footnotesize on}\ \color{#CAA8A4}\textsf{\footnotesize fire,}\ \color{#DFCDD1}\textsf{\footnotesize Rin-rin~!}}$
+${\color{#CAA8A4}\textsf{\footnotesize me}\ \color{#C39E9A}\textsf{\footnotesize whole,}\ \color{#B88E8A}\textsf{\footnotesize Rin-rin~!}}$
 
 <br clear="both"/>
 
 <div align="left">
 
-${\quad \color{#98A095}\textsf{\footnotesize Shut}\ \color{#8B907A}\textsf{\footnotesize up,}\ \color{#7D8876}\textsf{\footnotesize you}\ \color{#6E7D73}\textsf{\footnotesize annoying}\ \color{#5E6E64}\textsf{\footnotesize demon,}}$
+${\quad \color{#C2C8BF}\textsf{\footnotesize Shut}\ \color{#B1B8AE}\textsf{\footnotesize up,}\ \color{#9FA79C}\textsf{\footnotesize you}\ \color{#98A095}\textsf{\footnotesize annoying}\ \color{#8B907A}\textsf{\footnotesize demon,}}$
 
-${\color{#5E6E64}\textsf{\footnotesize before}\ \color{#6E7D73}\textsf{\footnotesize I}\ \color{#8B907A}\textsf{\footnotesize destroy}\ \color{#98A095}\textsf{\footnotesize your}\ \color{#8B907A}\textsf{\footnotesize chaos.}}$
+${\color{#8B907A}\textsf{\footnotesize before}\ \color{#7E8672}\textsf{\footnotesize I}\ \color{#717B69}\textsf{\footnotesize destroy}\ \color{#647060}\textsf{\footnotesize your}\ \color{#55625A}\textsf{\footnotesize chaos.}}$
 
 </div>
 
